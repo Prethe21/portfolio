@@ -6,6 +6,11 @@ Intelligence at THWS, Germany.
 Single-page site with a glassmorphic dark theme, teal → emerald gradient accents
 and an animated floating-orb background.
 
+**Live:** https://prethebha-portfolio.vercel.app
+
+Sections: Home · Education · Experience · Skills · Projects · Certifications ·
+Contact.
+
 ## Stack
 
 Plain HTML, CSS and vanilla JavaScript. **No framework, no build step** — the
@@ -49,6 +54,14 @@ inside the projects grid and edit the title, highlights and repo URL.
 **Adding a nav section** — add `<section id="newid">`, then add a matching
 `<a href="#newid" data-nav>` to *both* the desktop and mobile nav lists. The
 scroll-spy picks it up automatically from `section[id]`.
+
+**Nav breakpoint** — `.nav-links` (inline links) and `.nav-toggle` (hamburger)
+must share the same `min-width` media query, currently `1040px`. If they diverge
+there is a viewport range showing neither.
+
+**Certificate tiers** — `.tier` is the teal "Elite" pill; `.tier-silver` is the
+neutral metallic "Elite + Silver" pill. Courses below NPTEL's Elite threshold
+carry no tier pill at all.
 
 ## Animations
 

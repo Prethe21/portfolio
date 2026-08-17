@@ -452,7 +452,8 @@ button {
   gap: 0.25rem;
 }
 
-@media (min-width: 900px) {
+/* 7 nav items need more room than 6 before they crowd the logo. */
+@media (min-width: 1040px) {
   .nav-links {
     display: flex;
   }
@@ -501,7 +502,9 @@ button {
   color: hsl(var(--foreground));
 }
 
-@media (min-width: 900px) {
+/* Must match the .nav-links breakpoint exactly, or there is a viewport range
+   with neither the hamburger nor the inline links visible. */
+@media (min-width: 1040px) {
   .nav-toggle {
     display: none;
   }
@@ -970,6 +973,79 @@ button {
 
 .impact strong {
   color: hsl(var(--foreground));
+}
+
+/* -------------------------------------------------------- certifications */
+
+.cert-note {
+  font-size: 0.85rem;
+  color: hsl(var(--muted-foreground));
+  margin-top: 0.6rem;
+}
+
+/* Group heading within a section, e.g. "NPTEL Course Certifications". */
+.group-title {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin: 2.75rem 0 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.group-title:first-of-type {
+  margin-top: 0;
+}
+
+.score-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 0.25rem 0 0.85rem;
+}
+
+.score {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+  background: var(--gradient-primary);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: gradient-shift 3s ease-in-out infinite;
+}
+
+.tier {
+  display: inline-block;
+  padding: 0.18rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: hsl(var(--primary));
+  background: hsl(var(--primary) / 0.1);
+  border: 1px solid hsl(var(--primary) / 0.3);
+}
+
+/* Silver tier reads as neutral metallic, not the teal accent, so the two
+   NPTEL tiers are distinguishable at a glance. */
+.tier-silver {
+  color: hsl(210 16% 82%);
+  background: hsl(210 16% 82% / 0.1);
+  border-color: hsl(210 16% 82% / 0.35);
+}
+
+.hero-stack {
+  margin-top: 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: hsl(var(--primary) / 0.85);
 }
 
 /* ------------------------------------------------------------ experience */
