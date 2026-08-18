@@ -90,8 +90,3 @@ python3 -m http.server 8000
 Hosted on Vercel. Pushing to `main` triggers a deploy — no build command, the
 static files are served directly.
 
-## Credit
-
-Layout and motion design adapted from
-[pratik-nichite.vercel.app](https://pratik-nichite.vercel.app/); recoloured and
-rewritten from scratch in vanilla HTML/CSS/JS.
